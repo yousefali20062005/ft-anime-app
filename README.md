@@ -1,34 +1,27 @@
 <p align="center">
-  <img src="./logo.png" alt="FT Anime & Manga Logo" width="175" />
+  <img src="logo.png" alt="FT Anime & Manga Logo" width="140" />
 </p>
 
-<h1 align="center">🌸 FT Anime &amp; Manga v1.0.0 — عالم الأنمي والمانغا والمانهوا من Family Team</h1>
+<h1 align="center">🌸 FT Anime &amp; Manga — v1.1.0</h1>
+<p align="center">
+  <strong>عالم الأنمي والمانغا والمانهوا والكوميكس (DC • Marvel • Image • عربي) من Family Team</strong><br />
+  57 سيرفراً مباشراً • بدون إعلانات (درع WebView2 مدمج) • قارئ أوفلاين • غرف مشاهدة جماعية • تحديث تلقائي
+</p>
 
 <p align="center">
-  <b>تطبيق سطح مكتب سينمائي مجاني بالكامل لمشاهدة الأنمي وقراءة المانغا والمانهوا على ويندوز!</b><br/>
-  52 سيرفراً مباشراً (29 أنمي + 23 مانغا ومانهوا، بينها 20 سيرفراً عربياً) • تصفح وتصفية متقدمة • قارئ استوديو Webtoon/RTL وتحميل أوفلاين • درع حظر الإعلانات والنوافذ المنبثقة WebView2 • غرف مشاهدة جماعية • عربي (RTL) وإنجليزي (LTR) • تشفير FTK4
+  <a href="https://github.com/yousefali20062005/ft-anime-app/releases/latest/download/FT-Anime-Setup.exe">
+    <strong>⬇️ تحميل FT-Anime-Setup.exe (Windows 10 / 11)</strong>
+  </a>
 </p>
 
 ---
 
-## ⬇️ التحميل الرسمي (Windows 10 / 11)
+## ✨ أبرز مميزات الإصدار `v1.1.0`:
+- 🦸 **قسم الكوميكس العالمي والعربي الكامل (جديد في v1.1.0!):** 5 سيرفرات كوميكس مباشرة (`ComicHubFree Mega 1963→2026`، `YSK Comics Global HD` عبر 16 ناشراً، `YSK Comics عربي 🇸🇦` لباتمان وفينوم وفارس القمر وأيرون مان والموتى السائرون، `XoxoComic 2026 Hot`، و`MangaDex Comics`) مع بحث عربي وإنجليزي شامل (`باتمان / Batman / سبايدرمان / Spider-Man / Superman / Invincible / X-Men`).
+- 🎬 **29 سيرفر أنمي مباشر:** الافتراضي **`VidLink Anime Mega`** (أضخم مكتبة تشمل كل المواسم والأفلام والـ OVA) + `VidNest Direct` + **10 سيرفرات عربية وترجمة عربية** (`CineSrc 4K`، `VidZee 4K`، `VidSrc.su`، `WitAnime`، `Anime4Up`، `Animerco`، `Shahiid Anime`، `Okanime`، `VidFast`، `VidRock`) + تخطي الشارة `AniSkip` + **درع حظر الإعلانات والنوافذ المنبثقة**.
+- 📖 **23 سيرفر مانغا ومانهوا:** الافتراضي **`MangaDex الشامل (عربي + عالمي)`** + **10 سيرفرات عربية** (`TeamX/Olympus`، `LavaScans`، `KingOfShojo`، `3asq`، `AzoraMoon`، `SwatManga`، `RocksManga`، `MangaPro`) + 13 سيرفر عالمي HD + بحث ذكي متوازي عبر 15 سيرفراً.
+- 🖼️ **قارئ استوديو احترافي:** أوضاع `Webtoon الشريطي`، `LTR (كوميكس)`، `RTL (مانغا)`، وصفحتين متقابلتين + تحميل أوفلاين + مترجم حوارات فوري للعربية.
+- 🧭 **تبويب «تصفح» وتصفية متقدمة:** مسلسلات وأفلام أنمي، مانغا، مانهوا، مانها، DC Comics، Marvel، Image & Dark Horse، وكوميكس عربي 🇸🇦.
+- 🍿 **غرف مشاهدة جماعية + جدول الحلقات الأسبوعي + Discord Rich Presence + 5 ثيمات + تحديث تلقائي + بوابة موقع العائلة (HUB).**
 
-👉 **[تحميل FT-Anime-Setup.exe (الإصدار v1.0.0)](https://github.com/yousefali20062005/ft-anime-app/releases/latest/download/FT-Anime-Setup.exe)**
-
-أو حمّله وحدّثه تلقائياً بضغطة زر من داخل **[FT Hub](https://github.com/yousefali20062005/ft-hub-app/releases/latest/download/FT-Hub-Setup.exe)**.
-
----
-
-## 🔥 أبرز المميزات في v1.0.0
-
-* 🎬 **29 سيرفر أنمي مباشر (منها 10 سيرفرات عربية و 4K و SUB/DUB):** تشمل `CineSrc 4K`، `VidZee Pro 4K`، `VidSrc.su`، `Anime4Up عربي`، `WitAnime عربي`، `Animerco عربي`، `Shahiid Anime عربي`، `Okanime عربي`، `VidFast 4K`، `VidRock 4K` مع تخطي الشارة التلقائي (`AniSkip`) وتبديل فوري للسيرفرات.
-* 📖 **23 سيرفر مانغا ومانهوا (10 سيرفرات عربية مخصصة):** تشمل `MangaDex عربي`، `TeamX / Olympus عربي`، `LavaScans عربي`، `KingOfShojo عربي`، `العاشق 3asq عربي`، `Azora Moon عربي`، `Swat Manga عربي`، `روكس مانجا عربي`، `MangaPro عربي` مع خوارزمية تطابق صارم للأسماء وبحث ذكي تلقائي يمنع تكرار الفصول الخاطئة.
-* 🔍 **صفحة «تصفح» وتصفية متقدمة شاملة:** اختر القسم (كل الأنمي، مسلسلات أنمي، أفلام أنمي، OVA/ONA، مانغا يابانية، مانهوا كورية، مانها صينية) وصفِّ حسب التصنيف، الحالة، السنة، التقييم (`+9.0 ★` / `+8.0 ★`...) والترتيب.
-* 📱 **قارئ استوديو متكامل + تحميل أوفلاين:** وضع Webtoon العمودي المتصل، قراءة يمين-يسار RTL، صفحتين معاً، تحكم بالتكبير والسطوع وفلتر القراءة الدافئ، مع تنزيل الفصول للقراءة بدون إنترنت.
-* 🛡️ **درع حظر الإعلانات والنوافذ المنبثقة (WebView2 Native Shield):** يمنع النوافذ الإعلانية والمواقع المزعجة تلقائياً داخل كل سيرفرات المشاهدة.
-* 👥 **غرف مشاهدة جماعية أونلاين + جدول الحلقات الأسبوعي + Discord Rich Presence + 5 ثيمات سينمائية + دعم كامل للعربية (RTL) والإنجليزية (LTR) + بوابة `HUB` + تشفير `FTK4` وتحديث ذاتي تلقائي.**
-
----
-
-> 📦 **Release Binaries Only** — هذا المستودع مخصص لتوزيع النسخة الرسمية والتحديثات التلقائية فقط.
-> 🌐 **الموقع الرسمي:** https://family-team.netlify.app/
+🌐 **موقع العائلة:** https://family-team.netlify.app/
