@@ -2,7 +2,7 @@
   <img src="logo.png" alt="FT Anime & Manga Logo" width="140" />
 </p>
 
-<h1 align="center">🌸 FT Anime &amp; Manga — v1.1.0</h1>
+<h1 align="center">🌸 FT Anime &amp; Manga — v1.1.1</h1>
 <p align="center">
   <strong>عالم الأنمي والمانغا والمانهوا والكوميكس (DC • Marvel • Image • عربي) من Family Team</strong><br />
   57 سيرفراً مباشراً • بدون إعلانات (درع WebView2 مدمج) • قارئ أوفلاين • غرف مشاهدة جماعية • تحديث تلقائي
@@ -16,8 +16,9 @@
 
 ---
 
-## ✨ أبرز مميزات الإصدار `v1.1.0`:
-- 🦸 **قسم الكوميكس العالمي والعربي الكامل (جديد في v1.1.0!):** 5 سيرفرات كوميكس مباشرة (`ComicHubFree Mega 1963→2026`، `YSK Comics Global HD` عبر 16 ناشراً، `YSK Comics عربي 🇸🇦` لباتمان وفينوم وفارس القمر وأيرون مان والموتى السائرون، `XoxoComic 2026 Hot`، و`MangaDex Comics`) مع بحث عربي وإنجليزي شامل (`باتمان / Batman / سبايدرمان / Spider-Man / Superman / Invincible / X-Men`).
+## ✨ أبرز مميزات الإصدار `v1.1.1`:
+- 🚀 **نافذة تحديث تلقائية في منتصف الشاشة (جديد في v1.1.1!):** تظهر تلقائياً فور توفر إصدار جديد مثل باقي تطبيقات Family Team مع تنزيل وتثبيت تلقائي بضغطة زر واحدة، شارة تحديث واضحة في الشريط العلوي (`تحديث vX.Y.Z`)، وإصلاح تنسيق أزرار التحديث داخل الإعدادات.
+- 🦸 **قسم الكوميكس العالمي والعربي الكامل:** 5 سيرفرات كوميكس مباشرة (`ComicHubFree Mega 1963→2026`، `YSK Comics Global HD` عبر 16 ناشراً، `YSK Comics عربي 🇸🇦` لباتمان وفينوم وفارس القمر وأيرون مان والموتى السائرون، `XoxoComic 2026 Hot`، و`MangaDex Comics`) مع بحث عربي وإنجليزي شامل (`باتمان / Batman / سبايدرمان / Spider-Man / Superman / Invincible / X-Men`).
 - 🎬 **29 سيرفر أنمي مباشر:** الافتراضي **`VidLink Anime Mega`** (أضخم مكتبة تشمل كل المواسم والأفلام والـ OVA) + `VidNest Direct` + **10 سيرفرات عربية وترجمة عربية** (`CineSrc 4K`، `VidZee 4K`، `VidSrc.su`، `WitAnime`، `Anime4Up`، `Animerco`، `Shahiid Anime`، `Okanime`، `VidFast`، `VidRock`) + تخطي الشارة `AniSkip` + **درع حظر الإعلانات والنوافذ المنبثقة**.
 - 📖 **23 سيرفر مانغا ومانهوا:** الافتراضي **`MangaDex الشامل (عربي + عالمي)`** + **10 سيرفرات عربية** (`TeamX/Olympus`، `LavaScans`، `KingOfShojo`، `3asq`، `AzoraMoon`، `SwatManga`، `RocksManga`، `MangaPro`) + 13 سيرفر عالمي HD + بحث ذكي متوازي عبر 15 سيرفراً.
 - 🖼️ **قارئ استوديو احترافي:** أوضاع `Webtoon الشريطي`، `LTR (كوميكس)`، `RTL (مانغا)`، وصفحتين متقابلتين + تحميل أوفلاين + مترجم حوارات فوري للعربية.
